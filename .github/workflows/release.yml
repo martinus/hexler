@@ -25,7 +25,7 @@ jobs:
 
       - name: Install cargo-smart-release
         # cache cargo registry, git index and installed binaries to speed up repeated runs
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: |
             ~/.cargo/registry
